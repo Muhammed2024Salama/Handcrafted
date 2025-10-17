@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SiteBoss 550 - Ethernet Expansion Settings</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">A</div>
+                <div class="sidebar-title">Asentria</div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Control Panel</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">General</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Networking</span>
+                        <div class="caret"></div>
+                    </a>
+                    <ul class="submenu">
+                        <li class="nav-item">
+                            <a href="#">Network</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="#">Ethernet Expansion</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">Ethernet Bridge</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">SNMP</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">SNMP Traps</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">PPP</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">VPN</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">Routing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#">Servers</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Communication</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Security</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Events</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Device Management</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Scripting</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <div class="nav-icon"></div>
+                        <span class="nav-text">Administration</span>
+                        <div class="caret"></div>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-content">
+                    <div class="device-info">
+                        <h1>SiteBoss 550</h1>
+                        <div class="device-details">
+                            Site Name: 550-550006210 | Serial: 550006210 | Version: 2.12.473a STD
+                        </div>
+                    </div>
+                        <div class="user-section">
+                            <div class="user-name">Sam Wellick</div>
+                            <div class="icon icon-user" aria-label="User"></div>
+                            <div class="icon icon-help" aria-label="Help"></div>
+                            <div class="icon icon-exit" aria-label="Logout"></div>
+                        </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <div class="content">
+                <div class="title-bar">
+                    <h2 class="page-title">Ethernet Expansion Settings</h2>
+                    <div class="action-buttons">
+                        <button class="btn btn-discard btn-outline">Discard</button>
+                        <button class="btn btn-save">Save Changes</button>
+                    </div>
+                </div>
+
+                <!-- General Section -->
+                <div class="section panel">
+                    <h3 class="section-title">General</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label class="form-label">IP Address:</label>
+                            <input type="text" class="form-input" value="0.0.0.0">
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label">Router Address:</label>
+                            <input type="text" class="form-input" value="0.0.0.0">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label class="form-label">Subnet Mask:</label>
+                            <input type="text" class="form-input" value="255.255.255.0">
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label">NAT:</label>
+                            <input type="checkbox" class="form-checkbox" checked>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-divider"></div>
+
+                <!-- IPv6 Section -->
+                <div class="section panel">
+                    <h3 class="section-title">IPv6</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label class="form-label">Mode:</label>
+                            <select class="form-select">
+                                <option value="OFF" selected>OFF</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label">Static Address:</label>
+                            <input type="text" class="form-input" value="">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label class="form-label">Host Configuration Mode:</label>
+                            <select class="form-select">
+                                <option value="RADVD" selected>RADVD</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label class="form-label">Static Router:</label>
+                            <input type="text" class="form-input" value="">
+                        </div>
+                    </div>
+                </div>
+                <div class="section-divider"></div>
+
+                <!-- DHCP Section -->
+                <div class="section panel">
+                    <h3 class="section-title">DHCP</h3>
+                    <div class="dhcp-tabs">
+                        <button class="tab-button active">Standard Settings</button>
+                        <button class="tab-button">Advance Settings</button>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Starting IP Address:</label>
+                        <input type="text" class="form-input" value="0.0.0.0">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Lease Time (minutes):</label>
+                        <input type="text" class="form-input" value="60">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Bootfile Name:</label>
+                        <input type="text" class="form-input" value="">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">VoIP TFTP Server:</label>
+                        <input type="text" class="form-input" value="0.0.0.0">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Max Client:</label>
+                        <input type="text" class="form-input" value="50">
+                    </div>
+                </div>
+                <div class="section-divider"></div>
+
+                <!-- Secure Access Ethernet Card Section -->
+                <div class="section panel">
+                    <h3 class="section-title">Secure Access Ethernet Card</h3>
+                    <div class="form-group">
+                        <label class="form-label">Enable:</label>
+                        <select class="form-select">
+                            <option value="OFF" selected>OFF</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">IPv4 Address:</label>
+                        <input type="text" class="form-input" value="0.0.0.0">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">IPv6 Address:</label>
+                        <input type="text" class="form-input" value="">
+                    </div>
+                </div>
+                <div class="section-divider"></div>
+
+                <!-- Device Information Section -->
+                <div class="section panel">
+                    <h3 class="section-title">Device Information</h3>
+                    <div class="form-group">
+                        <label class="form-label">Device:</label>
+                        <select class="form-select">
+                            <option value="1" selected>1</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Name:</label>
+                        <input type="text" class="form-input" value="">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">IP Address:</label>
+                        <input type="text" class="form-input" value="0.0.0.0">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Port:</label>
+                        <input type="text" class="form-input" value="0">
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
